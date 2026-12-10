@@ -1,4 +1,3 @@
-# 4. Calculadora modular
 def sumar(a, b):
     return a + b
 

@@ -1,4 +1,3 @@
-// 13. Funcion subtotal
 Funcion subtotal <- CalcularSubtotal(precio, cantidad)
     subtotal <- precio * cantidad
 FinFuncion

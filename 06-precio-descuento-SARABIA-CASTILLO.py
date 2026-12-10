@@ -1,4 +1,3 @@
-# 6. Precio con descuento
 def precio_con_descuento(precio, descuento):
     final = precio - (precio * descuento / 100)
     return final

@@ -1,4 +1,3 @@
-# 8. El mayor de dos numeros
 def mayor(a, b):
     if a > b:
         return a

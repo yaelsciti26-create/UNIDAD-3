@@ -1,4 +1,3 @@
-# 10. Sistema modular de la papeleria
 def mostrar_bienvenida():
     print("Bienvenido a la papeleria")
     print("Aqui puedes comprar tus utiles")

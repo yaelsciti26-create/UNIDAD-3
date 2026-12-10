@@ -1,4 +1,3 @@
-# 5. Promedio de 3 calificaciones
 def promedio(c1, c2, c3):
     prom = (c1 + c2 + c3) / 3
     return prom

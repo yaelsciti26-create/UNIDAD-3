@@ -1,4 +1,3 @@
-// 12. Funcion area de un rectangulo
 Funcion area <- AreaRectangulo(base, altura)
     area <- base * altura
 FinFuncion

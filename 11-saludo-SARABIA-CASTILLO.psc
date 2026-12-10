@@ -1,4 +1,3 @@
-// 11. Procedimiento de saludo
 SubProceso Saludar(nombre)
     Escribir "Hola ", nombre
     Escribir "Bienvenido a la papeleria"

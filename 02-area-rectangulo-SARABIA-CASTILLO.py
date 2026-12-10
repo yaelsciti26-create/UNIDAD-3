@@ -1,4 +1,3 @@
-# 2. Area de un rectangulo
 def area_rectangulo(base, altura):
     area = base * altura
     return area

@@ -1,4 +1,3 @@
-// 14. Calculadora modular
 Funcion suma <- Sumar(a, b)
     suma <- a + b
 FinFuncion

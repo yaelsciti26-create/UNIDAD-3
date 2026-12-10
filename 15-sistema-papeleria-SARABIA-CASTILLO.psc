@@ -1,4 +1,3 @@
-// 15. Sistema modular de la papeleria
 Funcion subtotal <- CalcularSubtotal(precio, cantidad)
     Definir subtotal Como Real
     subtotal <- precio * cantidad

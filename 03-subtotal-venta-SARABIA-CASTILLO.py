@@ -1,4 +1,3 @@
-# 3. Subtotal de una venta
 def calcular_subtotal(precio, cantidad):
     subtotal = precio * cantidad
     return subtotal
